@@ -1,0 +1,2080 @@
+{
+  "meta": {
+    "exam": "SSC CGL",
+    "scope": "Class notes PDFs only (OCR draft)",
+    "version": "draft"
+  },
+  "lanes": [
+    {
+      "id": "general",
+      "label": "Overview",
+      "color": "#64748b"
+    },
+    {
+      "id": "north",
+      "label": "North India",
+      "color": "#2563eb"
+    },
+    {
+      "id": "south",
+      "label": "South India",
+      "color": "#059669"
+    },
+    {
+      "id": "religion",
+      "label": "Religion",
+      "color": "#7c3aed"
+    },
+    {
+      "id": "deccan",
+      "label": "Deccan",
+      "color": "#0891b2"
+    },
+    {
+      "id": "medieval",
+      "label": "Medieval North",
+      "color": "#d97706"
+    },
+    {
+      "id": "regional",
+      "label": "Regional States",
+      "color": "#db2777"
+    },
+    {
+      "id": "invasions",
+      "label": "Invasions",
+      "color": "#dc2626"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "introduction-sources",
+      "title": "Introduction & Sources",
+      "startYear": -1,
+      "endYear": 2025,
+      "lane": "general",
+      "category": "Topic",
+      "sourcePdfs": [
+        "introduction-01-class-notes-1"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Topics",
+          "Covered",
+          "Introduction",
+          "Herodotus:",
+          "History",
+          "HISTORY",
+          "Stone",
+          "Introduction",
+          "History",
+          "Palaeolithic",
+          "Stone",
+          "Lower",
+          "Palaeolithic"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Topics",
+        "Covered",
+        "Introduction",
+        "Herodotus:",
+        "History",
+        "HISTORY"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 0
+    },
+    {
+      "id": "indus-valley-civilization",
+      "title": "Indus Valley Civilization",
+      "startYear": -3300,
+      "endYear": -1300,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "indus-valley-civilization-01-class-notes-2"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Indus",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Indus",
+          "Valley",
+          "Aditya",
+          "Kushwah",
+          "Previous",
+          "Lecture",
+          "Topics",
+          "Covered",
+          "Valley",
+          "Introduction",
+          "Indus",
+          "Basic",
+          "Information",
+          "Major",
+          "Sites"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Indus",
+        "Valley",
+        "Aditya",
+        "Kushwah",
+        "Previous",
+        "Lecture",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 1
+    },
+    {
+      "id": "indus-valley-cont",
+      "title": "Indus Valley (cont.)",
+      "startYear": -3300,
+      "endYear": -1300,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "indus-valley-civilization-02-class-notes-3"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Indus",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Indus",
+          "Valley",
+          "Aditya",
+          "Kushwah",
+          "Previous",
+          "Lecture",
+          "Valley",
+          "Civilization",
+          "Topics",
+          "Covered",
+          "Introduction",
+          "Indus",
+          "Basic",
+          "Information",
+          "Major"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Indus",
+        "Valley",
+        "Aditya",
+        "Kushwah",
+        "Previous",
+        "Lecture",
+        "Valley",
+        "Civilization"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 2
+    },
+    {
+      "id": "vedic-culture-early",
+      "title": "Vedic Culture (Early)",
+      "startYear": -1500,
+      "endYear": -1000,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "vedic-culture-01-class-notes"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Lodus",
+          "Topics",
+          "Covered",
+          "Vedic",
+          "Culture",
+          "_",
+          "Pictographic",
+          "Written",
+          "Byxogy",
+          "Likely"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Lodus",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 3
+    },
+    {
+      "id": "vedic-culture-later",
+      "title": "Vedic Culture (Later)",
+      "startYear": -1000,
+      "endYear": -600,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "vedic-culture-02-class-notes"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Cutere",
+          "Topics",
+          "Covered",
+          "Vedic",
+          "Culture",
+          "Veda",
+          "Clan",
+          "Lilvetuve",
+          "Source.",
+          "Bramh"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Cutere",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 4
+    },
+    {
+      "id": "vedic-religion-society",
+      "title": "Vedic Religion & Society",
+      "startYear": -1500,
+      "endYear": -600,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "vedic-culture-03-class-notes"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Vedic",
+          "Topics",
+          "Covered",
+          "Vedic",
+          "Culture",
+          "Pact",
+          "Aryan",
+          "Kassite",
+          "Iraq",
+          "Mitanni"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Vedic",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 5
+    },
+    {
+      "id": "vedic-polity-economy",
+      "title": "Vedic Polity & Economy",
+      "startYear": -1500,
+      "endYear": -600,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "vedic-culture-04-class-notes"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Topics",
+          "Covered",
+          "Vedic",
+          "Culture",
+          "Medic",
+          "Culture",
+          "Postvedic",
+          "Baath",
+          "",
+          "Vedic",
+          "Rigvedic",
+          "Period",
+          "Helens"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Topics",
+        "Covered",
+        "Vedic",
+        "Culture",
+        "Medic",
+        "Culture"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 6
+    },
+    {
+      "id": "mahajanapadas",
+      "title": "Mahajanapadas",
+      "startYear": -600,
+      "endYear": -300,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "mahajanpadas"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Vedic",
+          "Caltuve",
+          "Topics",
+          "Covered",
+          "Mahajanapadas",
+          "Cuil",
+          "Cure",
+          "Mahayanpod",
+          "Political",
+          "Unit"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Vedic",
+        "Caltuve",
+        "Topics"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 7
+    },
+    {
+      "id": "magadha-empire",
+      "title": "Magadha Empire",
+      "startYear": -600,
+      "endYear": -300,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "magadh-empire"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Magadh",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Magadh",
+          "Empire",
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Reli",
+          "Revoltion",
+          "Topics",
+          "Covered",
+          "Magadha",
+          "Empire",
+          "Samyale",
+          "Sayed"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Magadh",
+        "Empire",
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Reli"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 8
+    },
+    {
+      "id": "mauryan-empire",
+      "title": "Mauryan Empire",
+      "startYear": -322,
+      "endYear": -185,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "mouryan-empire-01-class-notes"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Trani",
+          "Topics",
+          "Covered",
+          "Empire",
+          "Lave",
+          "Rawal",
+          "Olympia",
+          "Alevendad",
+          "Born>",
+          "Plalace-r"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Trani",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 9
+    },
+    {
+      "id": "mauryan-administration",
+      "title": "Mauryan Administration",
+      "startYear": -322,
+      "endYear": -185,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "mouryan-empire-02-class-notes"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Tnverion",
+          "Topics",
+          "Covered",
+          "Mauryan",
+          "Empire",
+          "Bosn",
+          "Chanakye,",
+          "Death",
+          "Science",
+          "Avid"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Tnverion",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 10
+    },
+    {
+      "id": "ashoka-dhamma",
+      "title": "Ashoka & Dhamma",
+      "startYear": -268,
+      "endYear": -232,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "mouryan-empire-03-class-notes"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Mauryan",
+          "Empive",
+          "Topics",
+          "Covered",
+          "Mauryan",
+          "Empire",
+          "Fedh",
+          "Chands,",
+          "Bindusay",
+          "Pier"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Mauryan",
+        "Empive",
+        "Topics"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 11
+    },
+    {
+      "id": "post-mauryan-period",
+      "title": "Post-Mauryan Period",
+      "startYear": -185,
+      "endYear": 300,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "post-mauryan-empire-lecture-1"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Mouryar",
+          "Topics",
+          "Covered",
+          "Fost",
+          "Mauryan",
+          "Empire",
+          "Ashoka",
+          "Rock",
+          "Edicts",
+          "Pillar"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Mouryar",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 12
+    },
+    {
+      "id": "post-mauryan-cont",
+      "title": "Post-Mauryan (cont.)",
+      "startYear": -185,
+      "endYear": 300,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "post-mauryan-empire-lecture-2"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Topics",
+          "Covered",
+          "Fost",
+          "Mauryan",
+          "Empire",
+          "Empire",
+          "Mouxyan",
+          "Ewhire",
+          "Deline",
+          "Maurya)"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Topics",
+        "Covered",
+        "Fost"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 13
+    },
+    {
+      "id": "post-mauryan-cont-14",
+      "title": "Post-Mauryan (cont.)",
+      "startYear": -185,
+      "endYear": 300,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "post-mauryan-empire-lecture-3"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Post",
+          "Hess",
+          "Embive",
+          "Topics",
+          "Covered",
+          "Post",
+          "Mauryan",
+          "Empire",
+          "Deshi",
+          "Fmbixe"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Post",
+        "Hess",
+        "Embive"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 14
+    },
+    {
+      "id": "religious-movements",
+      "title": "Religious Movements",
+      "startYear": -600,
+      "endYear": 200,
+      "lane": "religion",
+      "category": "Topic",
+      "sourcePdfs": [
+        "relegious-revolution-1"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwaha",
+          "Topics",
+          "Covered",
+          "Centary",
+          "Relia",
+          "Jenism",
+          "Acharya",
+          "WIT)",
+          "Vaxta",
+          "Kombo2_",
+          "Nosthen",
+          "Mahayanpad",
+          "Capital",
+          "Business"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwaha",
+        "Topics",
+        "Covered",
+        "Centary",
+        "Relia",
+        "Jenism",
+        "Acharya"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 15
+    },
+    {
+      "id": "buddhism",
+      "title": "Buddhism",
+      "startYear": -563,
+      "endYear": 200,
+      "lane": "religion",
+      "category": "Topic",
+      "sourcePdfs": [
+        "relegious-revolution-2"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwaha",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Century",
+          "Religious",
+          "Revolution",
+          "Janism",
+          "Topics",
+          "Covered",
+          "Century",
+          "Neliqiows",
+          "Revohition,",
+          "Jainism"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwaha",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Century",
+        "Religious",
+        "Revolution"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 16
+    },
+    {
+      "id": "jainism",
+      "title": "Jainism",
+      "startYear": -599,
+      "endYear": 200,
+      "lane": "religion",
+      "category": "Topic",
+      "sourcePdfs": [
+        "relegious-revolution-3"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Century",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Century",
+          "Rekigious",
+          "Revo",
+          "Aditya",
+          "Kushwaha",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Religion",
+          "Reval.",
+          "Topics",
+          "Century",
+          "Rehigi",
+          "Revolution",
+          "Triratna"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Century",
+        "Rekigious",
+        "Revo",
+        "Aditya",
+        "Kushwaha",
+        "Recap",
+        "Previous",
+        "Lecture"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 17
+    },
+    {
+      "id": "religious-developments",
+      "title": "Religious Developments",
+      "startYear": -600,
+      "endYear": 200,
+      "lane": "religion",
+      "category": "Topic",
+      "sourcePdfs": [
+        "relegious-revolution-4"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwaha",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Rehi",
+          "Topics",
+          "Covered",
+          "Century",
+          "Religiour",
+          "Revolktion",
+          "Anoma",
+          "River",
+          "Panera:",
+          "Karnthak"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwaha",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Rehi",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 18
+    },
+    {
+      "id": "gupta-empire",
+      "title": "Gupta Empire",
+      "startYear": 320,
+      "endYear": 550,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "gupta-era-01"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Rinpire—",
+          "Topics",
+          "Covered",
+          "Gupta",
+          "",
+          "Coundey",
+          "Ouse",
+          "Mithvedales",
+          "Fnsenbhon",
+          "Habra"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Rinpire—",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 19
+    },
+    {
+      "id": "post-gupta-harsha",
+      "title": "Post-Gupta / Harsha",
+      "startYear": 550,
+      "endYear": 750,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "post-gupta-era-02"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Gupte",
+          "Topics",
+          "Covered",
+          "Post",
+          "Gupta",
+          "Samudya",
+          "Skand",
+          "Seer",
+          "Hoey",
+          "Satie"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Gupte",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 20
+    },
+    {
+      "id": "pre-medieval-dynasties",
+      "title": "Pre-Medieval Dynasties",
+      "startYear": 550,
+      "endYear": 1200,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "pre-medieval-dyansty-01-after-gupta"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Gupta",
+          "Topics",
+          "Covered",
+          "Post",
+          "Gupta",
+          "Medieval",
+          "Period",
+          "",
+          "",
+          "Vardhon"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Gupta",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 21
+    },
+    {
+      "id": "pre-medieval-cont",
+      "title": "Pre-Medieval (cont.)",
+      "startYear": 550,
+      "endYear": 1200,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "pre-medieval-dyansty-02-after-gupta"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Medieval",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Medieval",
+          "Periods",
+          "Dynesties)",
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Medieval",
+          "Period",
+          "Topics",
+          "Covered",
+          "Medieval",
+          "Peviod",
+          "Struggle."
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Medieval",
+        "Periods",
+        "Dynesties)",
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 22
+    },
+    {
+      "id": "pre-medieval-cont-23",
+      "title": "Pre-Medieval (cont.)",
+      "startYear": 550,
+      "endYear": 1200,
+      "lane": "north",
+      "category": "Topic",
+      "sourcePdfs": [
+        "pre-medieval-dyansty-03-after-gupta"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Medieval",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Medieval",
+          "Periods",
+          "Dynesties)",
+          "Aditya",
+          "Kushwah",
+          "TectaroNo-03",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Medieval",
+          "Pesiod",
+          "Dynasty)",
+          "Topics",
+          "Covered",
+          "Medieval"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Medieval",
+        "Periods",
+        "Dynesties)",
+        "Aditya",
+        "Kushwah",
+        "TectaroNo-03",
+        "Recap",
+        "Previous"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 23
+    },
+    {
+      "id": "sangam-age",
+      "title": "Sangam Age",
+      "startYear": -300,
+      "endYear": 300,
+      "lane": "south",
+      "category": "Topic",
+      "sourcePdfs": [
+        "sangam-era-after-pre-medieval"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Medieval",
+          "Period.",
+          "Dynes)",
+          "Topics",
+          "Covered",
+          "Sangam",
+          "Period",
+          "South",
+          "India",
+          "Sangam"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Medieval",
+        "Period.",
+        "Dynes)"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 24
+    },
+    {
+      "id": "south-indian-kingdoms",
+      "title": "South Indian Kingdoms",
+      "startYear": 300,
+      "endYear": 1200,
+      "lane": "south",
+      "category": "Topic",
+      "sourcePdfs": [
+        "south-inidan-emp-01"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "South",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "South",
+          "Indian",
+          "Empire",
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Pangan",
+          "Topics",
+          "Covered",
+          "Southern",
+          "Empire",
+          "_",
+          "Capi"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "South",
+        "Indian",
+        "Empire",
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 25
+    },
+    {
+      "id": "south-indian-kingdoms-cont",
+      "title": "South Indian Kingdoms (cont.)",
+      "startYear": 300,
+      "endYear": 1200,
+      "lane": "south",
+      "category": "Topic",
+      "sourcePdfs": [
+        "south-inidan-emp-02"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "South",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "South",
+          "Indian",
+          "Empire",
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Topic",
+          "Topics",
+          "Covered",
+          "Southern",
+          "Empire",
+          "Cholas",
+          "ASTER"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "South",
+        "Indian",
+        "Empire",
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 26
+    },
+    {
+      "id": "vijayanagara-bahmani",
+      "title": "Vijayanagara & Bahmani",
+      "startYear": 1336,
+      "endYear": 1646,
+      "lane": "deccan",
+      "category": "Topic",
+      "sourcePdfs": [
+        "vijaynagar-empire-and-bahamani-empire-lec-01"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Paes",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Paes",
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Provincial",
+          "Sfafes",
+          "Topics",
+          "Covered",
+          "Vijaynagar",
+          "Bahmani",
+          "Empire",
+          "Yiyaynnagan",
+          "Balhovmant"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Paes",
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Provincial",
+        "Sfafes"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 27
+    },
+    {
+      "id": "vijayanagara-bahmani-cont",
+      "title": "Vijayanagara & Bahmani (cont.)",
+      "startYear": 1336,
+      "endYear": 1646,
+      "lane": "deccan",
+      "category": "Topic",
+      "sourcePdfs": [
+        "vijaynagar-empire-and-bahamani-empire-lec-02"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Paes",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Paes",
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Topics",
+          "Covered",
+          "Vijaynagar",
+          "Bahmani",
+          "Empire",
+          "Vieyngar",
+          "Seat",
+          "Administration",
+          "Vijayana"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Paes",
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 28
+    },
+    {
+      "id": "delhi-sultanate",
+      "title": "Delhi Sultanate",
+      "startYear": 1206,
+      "endYear": 1526,
+      "lane": "medieval",
+      "category": "Topic",
+      "sourcePdfs": [
+        "delhi-sultanate-1"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "TEnvasion",
+          "Topics",
+          "Covered",
+          "Delhi",
+          "Expansion",
+          "Ghori",
+          "Mohammad",
+          "Ghori.",
+          "Thereafter",
+          "India"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "TEnvasion",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 29
+    },
+    {
+      "id": "delhi-sultanate-khilji",
+      "title": "Delhi Sultanate (Khilji)",
+      "startYear": 1290,
+      "endYear": 1320,
+      "lane": "medieval",
+      "category": "Topic",
+      "sourcePdfs": [
+        "delhi-sultanate-2"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Delhi",
+          "Shapes",
+          "Topics",
+          "Covered",
+          "Delhi",
+          "JAonsudin",
+          "Litutmish,",
+          "Bate!",
+          "Sindh",
+          "San)"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Delhi",
+        "Shapes",
+        "Topics"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 30
+    },
+    {
+      "id": "delhi-sultanate-tughlaq",
+      "title": "Delhi Sultanate (Tughlaq)",
+      "startYear": 1320,
+      "endYear": 1414,
+      "lane": "medieval",
+      "category": "Topic",
+      "sourcePdfs": [
+        "delhi-sultanate-3"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Delha",
+          "Topics",
+          "Covered",
+          "Delhi",
+          "After",
+          "Iltutmish,",
+          "Ruknuddin",
+          "Firoz",
+          "Shah",
+          "Turkan"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Delha",
+        "Topics",
+        "Covered"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 31
+    },
+    {
+      "id": "delhi-sultanate-sayyid-lodi",
+      "title": "Delhi Sultanate (Sayyid/Lodi)",
+      "startYear": 1414,
+      "endYear": 1526,
+      "lane": "medieval",
+      "category": "Topic",
+      "sourcePdfs": [
+        "delhi-sultanate-4"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Recap",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Delhi",
+          "Qublende",
+          "Topics",
+          "Covered",
+          "Khilji",
+          "Dynasty",
+          "A.D.)",
+          "Khilji",
+          "Jalaluddin",
+          "Firoz",
+          "Shah",
+          "Khilji."
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Delhi",
+        "Qublende",
+        "Topics",
+        "Covered",
+        "Khilji"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 32
+    },
+    {
+      "id": "delhi-sultanate-admin",
+      "title": "Delhi Sultanate Admin",
+      "startYear": 1206,
+      "endYear": 1526,
+      "lane": "medieval",
+      "category": "Topic",
+      "sourcePdfs": [
+        "delhi-sultanate-5"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Paes",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Paes",
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Delhi",
+          "Sulferate",
+          "Topics",
+          "Covered",
+          "Delhi",
+          "Sultanate",
+          "Alauddin",
+          "Khilji",
+          "A.D.)"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Paes",
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Delhi",
+        "Sulferate"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 33
+    },
+    {
+      "id": "delhi-sultanate-culture",
+      "title": "Delhi Sultanate Culture",
+      "startYear": 1206,
+      "endYear": 1526,
+      "lane": "medieval",
+      "category": "Topic",
+      "sourcePdfs": [
+        "delhi-sultanate-6"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Delhe",
+          "Sultanat",
+          "Topics",
+          "Covered",
+          "Delhi",
+          "Sultanate",
+          "Garsary)",
+          "Gav}",
+          "WIVESC",
+          ""
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Delhe",
+        "Sultanat",
+        "Topics"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 34
+    },
+    {
+      "id": "provincial-states",
+      "title": "Provincial States",
+      "startYear": 1206,
+      "endYear": 1700,
+      "lane": "regional",
+      "category": "Topic",
+      "sourcePdfs": [
+        "provincial-state-lec-1"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Topics",
+          "Covered",
+          "Provincial",
+          "Jaunpur,",
+          "Malwa,",
+          "Gujrat,",
+          "Mewar,",
+          "Marwad)",
+          "Muhammad",
+          "Tughlagq,"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Topics",
+        "Covered",
+        "Provincial"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 35
+    },
+    {
+      "id": "provincial-states-cont",
+      "title": "Provincial States (cont.)",
+      "startYear": 1206,
+      "endYear": 1700,
+      "lane": "regional",
+      "category": "Topic",
+      "sourcePdfs": [
+        "provincial-state-lec-2"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Paes",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Paes",
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "States",
+          "Tounpur,",
+          "Mob,",
+          "Mewar,",
+          "Mayuiad",
+          "Topics",
+          "Covered",
+          "Provincial",
+          "Jaunpur,"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Paes",
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "States",
+        "Tounpur,"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 36
+    },
+    {
+      "id": "bhakti-sufi-movements",
+      "title": "Bhakti & Sufi Movements",
+      "startYear": 700,
+      "endYear": 1700,
+      "lane": "religion",
+      "category": "Topic",
+      "sourcePdfs": [
+        "bhakti-sufi-movement"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "Rohomant",
+          "Empise",
+          "Topics",
+          "Covered",
+          "Bhakti",
+          "Sufi",
+          "Movement",
+          "Bhakti",
+          "Movement",
+          "India"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "Rohomant",
+        "Empise",
+        "Topics"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 37
+    },
+    {
+      "id": "foreign-invasions",
+      "title": "Foreign Invasions",
+      "startYear": 1000,
+      "endYear": 1526,
+      "lane": "invasions",
+      "category": "Topic",
+      "sourcePdfs": [
+        "forein-invasions"
+      ],
+      "parallelIds": [],
+      "parentId": null,
+      "summary": "Aditya",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Aditya",
+          "Kushwah",
+          "Recap",
+          "Previous",
+          "Lecture",
+          "",
+          "Empire",
+          "Topics",
+          "Covered",
+          "Foriegn",
+          "Invasions",
+          "Mage",
+          "Founder",
+          "Magadh",
+          "Dynesty"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Aditya",
+        "Kushwah",
+        "Recap",
+        "Previous",
+        "Lecture",
+        "",
+        "Empire",
+        "Topics"
+      ],
+      "keywords": [],
+      "children": [],
+      "sortOrder": 38
+    }
+  ],
+  "edges": []
+}

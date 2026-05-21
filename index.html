@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSC CGL — Ancient History Revision</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/timeline.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-brand">
+      <h1>Ancient History</h1>
+      <p class="subtitle">SSC CGL Visual Revision</p>
+    </div>
+    <div class="header-controls">
+      <div class="search-wrap">
+        <input type="search" id="search-input" placeholder="Search topics, rulers, facts…" aria-label="Search history topics">
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+      <label class="control-label" for="era-jump">Jump to era</label>
+      <select id="era-jump" aria-label="Jump to historical era">
+        <option value="">All eras</option>
+      </select>
+      <label class="exam-toggle">
+        <input type="checkbox" id="exam-mode">
+        <span>Exam mode</span>
+      </label>
+    </div>
+  </header>
+
+  <div class="timeline-toolbar">
+    <div class="zoom-controls">
+      <button type="button" id="zoom-out" aria-label="Zoom out timeline">−</button>
+      <span id="zoom-label">100%</span>
+      <button type="button" id="zoom-in" aria-label="Zoom in timeline">+</button>
+    </div>
+    <div class="lane-tabs" id="lane-tabs" role="tablist" aria-label="Timeline lanes"></div>
+  </div>
+
+  <main class="app-main">
+    <section class="timeline-section" aria-label="Interactive history timeline">
+      <div class="timeline-scroll" id="timeline-scroll">
+        <div class="timeline-canvas" id="timeline-canvas">
+          <svg class="parallel-connectors" id="parallel-connectors" aria-hidden="true"></svg>
+          <div class="timeline-axis" id="timeline-axis"></div>
+          <div class="timeline-lanes" id="timeline-lanes"></div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="detail-panel" id="detail-panel" aria-label="Revision details" hidden>
+      <button type="button" class="panel-close" id="panel-close" aria-label="Close detail panel">×</button>
+      <div class="panel-handle" aria-hidden="true"></div>
+      <div class="panel-content" id="panel-content"></div>
+    </aside>
+  </main>
+
+  <nav class="footer-nav" aria-label="Quick navigation">
+    <button type="button" data-view="timeline" class="active">Timeline</button>
+    <button type="button" data-view="topics">Topics</button>
+    <button type="button" data-view="exam">Exam Facts</button>
+  </nav>
+
+  <section class="topics-grid-section" id="topics-section" hidden>
+    <h2>All topics</h2>
+    <div class="topics-grid" id="topics-grid"></div>
+  </section>
+
+  <section class="exam-section" id="exam-section" hidden>
+    <h2>Exam facts (all topics)</h2>
+    <ul class="exam-list" id="exam-list"></ul>
+  </section>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

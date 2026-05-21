@@ -1,0 +1,839 @@
+{
+  "meta": {
+    "exam": "SSC CGL",
+    "scope": "Class notes PDFs only",
+    "version": "1.0"
+  },
+  "lanes": [
+    { "id": "general", "label": "Overview", "color": "#64748b" },
+    { "id": "north", "label": "North India", "color": "#2563eb" },
+    { "id": "south", "label": "South India", "color": "#059669" },
+    { "id": "religion", "label": "Religion", "color": "#7c3aed" },
+    { "id": "deccan", "label": "Deccan", "color": "#0891b2" },
+    { "id": "medieval", "label": "Medieval North", "color": "#d97706" },
+    { "id": "regional", "label": "Regional States", "color": "#db2777" },
+    { "id": "invasions", "label": "Invasions", "color": "#dc2626" }
+  ],
+  "nodes": [
+    {
+      "id": "introduction",
+      "title": "Introduction & Historical Sources",
+      "startYear": 1,
+      "endYear": 2025,
+      "lane": "general",
+      "category": "Overview",
+      "sortOrder": 1,
+      "sourcePdfs": ["Introduction 01 Class Notes(1).pdf"],
+      "parallelIds": [],
+      "summary": "Framework for ancient Indian history: literary, archaeological, and foreign accounts used in SSC.",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Three-age classification: Stone → Bronze → Iron",
+          "Sources: Indigenous (Vedas, epics, Jain/Buddhist texts) + Foreign (Greek, Chinese pilgrims)",
+          "Archaeology: excavation, inscriptions (Ashokan edicts), coins"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": [],
+        "literature": [
+          "Literary: Vedas, Puranas, Dharmashastras",
+          "Foreign: Megasthenes (Indica), Fa-Hien, Hiuen Tsang, Al-Biruni"
+        ],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Ashokan inscriptions — earliest deciphered Indian records (Brahmi script)",
+        "Hiuen Tsang visited Harsha's court",
+        "Al-Biruni wrote Kitab-ul-Hind (Sultan Mahmud era)"
+      ],
+      "keywords": ["sources", "archaeology", "inscriptions", "numismatics"],
+      "children": []
+    },
+    {
+      "id": "indus-valley",
+      "title": "Indus Valley Civilization",
+      "startYear": -3300,
+      "endYear": -1300,
+      "lane": "north",
+      "category": "Civilization",
+      "sortOrder": 2,
+      "sourcePdfs": [
+        "Indus Valley civilization 01 Class Notes(2).pdf",
+        "Indus Valley civilization 02  Class Notes(3).pdf"
+      ],
+      "parallelIds": [],
+      "summary": "First urban civilization of Indian subcontinent; mature phase Harappan (2600–1900 BCE).",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Discovery: Harappa (1921, Daya Ram Sahni); Mohenjodaro (1922, R.D. Banerjee",
+          "Phases: Early Harappan → Mature Harappan → Late Harappan",
+          "Decline theories: Aryan invasion (discredited), floods, climate change, tectonic shifts"
+        ],
+        "administration": [
+          "Urban planning: grid pattern streets, drainage, Great Bath (Mohenjodaro)",
+          "No clear evidence of kings; possibly merchant oligarchy or priest rulers",
+          "Standardized weights and measures, script (undeciphered)"
+        ],
+        "architecture": [
+          "Great Bath (Mohenjodaro), granaries, dockyard at Lothal",
+          "Burnt brick houses, no large temples (possibly proto-Shiva Pashupati seal)",
+          "Sites: Harappa, Mohenjodaro, Lothal, Kalibangan, Chanhudaro, Dholavira"
+        ],
+        "religion": [
+          "Pashupati seal (proto-Shiva), Mother Goddess, tree & animal worship",
+          "Burial practices varied; no grand religious monuments"
+        ],
+        "literature": ["Script undeciphered — boustrophedon short inscriptions on seals"],
+        "artCulture": [
+          "Bronze Dancing Girl (Mohenjodaro), pottery, beads, terracotta figurines",
+          "Cotton cultivation evidence; trade with Mesopotamia"
+        ]
+      },
+      "examFacts": [
+        "IVC = Bronze Age, NOT Chalcolithic alone",
+        "Lothal = dockyard / port city (Gujarat)",
+        "Dholavira = water management, sign board",
+        "Only city with stone fortification: Dholavira",
+        "First discovered site: Harappa (hence Harappan Civilization)",
+        "Horse NOT found in mature Harappan — key SSC point"
+      ],
+      "keywords": ["Harappa", "Mohenjodaro", "Lothal", "Pashupati", "Great Bath", "bronze"],
+      "children": [
+        { "id": "harappa", "title": "Harappa", "type": "Site", "details": ["Punjab (Pakistan); granary, cemetery"] },
+        { "id": "mohenjodaro", "title": "Mohenjodaro", "type": "Site", "details": ["Sind; Great Bath, Great Granary"] }
+      ]
+    },
+    {
+      "id": "vedic-culture",
+      "title": "Vedic Age",
+      "startYear": -1500,
+      "endYear": -600,
+      "lane": "north",
+      "category": "Period",
+      "sortOrder": 3,
+      "sourcePdfs": [
+        "Vedic culture 01_ Class Notes.pdf",
+        "Vedic culture 02 Class Notes.pdf",
+        "Vedic culture 03_ Class Notes.pdf",
+        "Vedic culture 04 Class Notes.pdf"
+      ],
+      "parallelIds": [],
+      "summary": "Rig Vedic (Early) and Later Vedic periods; foundation of Hindu society, polity, and religion.",
+      "sections": {
+        "rulers": [
+          "Early Vedic: tribal chief (Rajan), no large kingdoms",
+          "Later Vedic: Janapadas emerge; Kuru, Panchala powerful"
+        ],
+        "events": [
+          "Early Vedic: Sapta Sindhu region (Punjab)",
+          "Later Vedic: expansion to Ganga-Yamuna doab",
+          "Painted Grey Ware (PGW) associated with Later Vedic",
+          "Iron use begins in Later Vedic period"
+        ],
+        "administration": [
+          "Sabha and Samiti — tribal assemblies",
+          "Later: taxation, territorial kingship strengthening"
+        ],
+        "architecture": [],
+        "religion": [
+          "Early: nature worship (Indra, Agni, Varuna)",
+          "Later: sacrifices (yajnas) elaborate; Brahman supremacy",
+          "Rig, Sama, Yajur, Atharva Vedas; Brahmanas, Aranyakas, Upanishads"
+        ],
+        "literature": [
+          "Rig Veda — oldest text (Early Vedic)",
+          "Upanishads — philosophical (Later Vedic)",
+          "Four varnas crystallize in Later Vedic period"
+        ],
+        "artCulture": ["Oral tradition; later written in Sanskrit"]
+      },
+      "examFacts": [
+        "Early Vedic = Rig Vedic period",
+        "Iron NOT in Early Vedic; appears Later Vedic",
+        "Dasas/Dasyus mentioned in Rig Veda",
+        "Vidatha = assembly (Early Vedic)",
+        "Gotra system — exogamous clans"
+      ],
+      "keywords": ["Rig Veda", "Later Vedic", "PGW", "varna", "Upanishads", "Sapta Sindhu"],
+      "children": [
+        { "id": "early-vedic", "title": "Early (Rig) Vedic", "type": "Phase", "details": ["c. 1500–1000 BCE; Punjab"] },
+        { "id": "later-vedic", "title": "Later Vedic", "type": "Phase", "details": ["c. 1000–600 BCE; Ganga valley"] }
+      ]
+    },
+    {
+      "id": "mahajanapadas",
+      "title": "Mahajanapadas & Rise of Magadha",
+      "startYear": -600,
+      "endYear": -300,
+      "lane": "north",
+      "category": "Polity",
+      "sortOrder": 4,
+      "sourcePdfs": ["Mahajanpadas.pdf", "magadh empire.pdf"],
+      "parallelIds": ["religious-movements"],
+      "summary": "Sixteen great states; Magadha emerges supreme under Haryanka, Shishunaga, Nanda.",
+      "sections": {
+        "rulers": [
+          "Bimbisara (Haryanka) — founded Magadha expansion",
+          "Ajatashatru — succeeded Bimbisara; war with Kosala",
+          "Mahapadma Nanda — first empire builder (Nanda dynasty)"
+        ],
+        "events": [
+          "16 Mahajanapadas — Anga, Magadha, Kashi, Kosala, Vajji, Malla, Chedi, Kuru, Panchala, Matsya, Surasena, Assaka, Avanti, Gandhara, Kamboja",
+          "Magadha capitals: Rajgir (Rajagriha) → Pataliputra",
+          "Persian invasion (Darius) — northwest affected"
+        ],
+        "administration": [
+          "Standing army under Nandas",
+          "Control of iron ore (Rajgir) and trade routes"
+        ],
+        "architecture": [],
+        "religion": ["Buddhism and Jainism born in this period"],
+        "literature": ["Buddhist texts mention mahajanapadas"],
+        "artCulture": ["Coinage: punch-marked coins (PMC)"]
+      },
+      "examFacts": [
+        "Magadha = most powerful mahajanapada",
+        "Vajji = first republic (licchavi)",
+        "Alexander invaded during Nanda rule (326 BCE)",
+        "Pataliputra = Patna today",
+        "16 Mahajanapadas — SSC frequently asks list/count"
+      ],
+      "keywords": ["Mahajanapadas", "Magadha", "Bimbisara", "Nanda", "Pataliputra"],
+      "children": []
+    },
+    {
+      "id": "mauryan-empire",
+      "title": "Mauryan Empire",
+      "startYear": -322,
+      "endYear": -185,
+      "lane": "north",
+      "category": "Dynasty",
+      "sortOrder": 5,
+      "sourcePdfs": [
+        "Mouryan Empire 01_ Class Notes.pdf",
+        "Mouryan Empire 02_ Class Notes.pdf",
+        "Mouryan Empire 03_ Class Notes.pdf"
+      ],
+      "parallelIds": ["sangam-era"],
+      "summary": "First pan-Indian empire; Chandragupta to Ashoka; Kautilya's Arthashastra.",
+      "sections": {
+        "rulers": [
+          "Chandragupta Maurya (322–298 BCE) — founded empire; Chanakya",
+          "Bindusara (298–273 BCE)",
+          "Ashoka (268–232 BCE) — Kalinga war 261 BCE; Dhamma",
+          "Last: Brihadratha (assassinated by Pushyamitra Shunga)"
+        ],
+        "events": [
+          "Alexander's retreat → Chandragupta defeats Seleucus Nicator",
+          "Kalinga War (261 BCE) — Ashoka embraces Buddhism",
+          "Third Buddhist Council at Pataliputra (Ashoka)",
+          "Empire divided after Ashoka; decline by 185 BCE"
+        ],
+        "administration": [
+          "Arthashastra — seven elements of state (swamin, amatya, janapada, durga, kosa, danda, mitra)",
+          "Provincial divisions; espionage system (Chanakya)",
+          "Ashoka's Dhamma Mahamatras"
+        ],
+        "architecture": [
+          "Ashokan pillars — Sarnath Lion Capital (national emblem)",
+          "Rock edicts and pillar edicts (Brahmi & Kharosthi)",
+          "Megasthenes described Pataliputra palace"
+        ],
+        "religion": [
+          "Ashoka propagated Dhamma (not Buddhism alone to subjects)",
+          "Tolerance of all sects"
+        ],
+        "literature": [
+          "Arthashastra — Kautilya/Chanakya",
+          "Indica — Megasthenes (lost)",
+          "Ashokan inscriptions — primary source"
+        ],
+        "artCulture": ["Mauryan polish on pillars; stupas begin (Sanchi later expanded)"]
+      },
+      "examFacts": [
+        "National Emblem = Sarnath Lion Capital (Ashoka pillar)",
+        "Megasthenes = Greek ambassador at Chandragupta's court",
+        "Kalinga war = turning point for Ashoka",
+        "Mauryan art: highly polished stone (pillars)",
+        "Capital: Pataliputra throughout"
+      ],
+      "keywords": ["Ashoka", "Chandragupta", "Kalinga", "Arthashastra", "Megasthenes", "Dhamma"],
+      "children": [
+        { "id": "ashoka", "title": "Ashoka", "type": "Ruler", "details": ["Rock Edict XIII — Kalinga war", "Sent missionaries abroad"] }
+      ]
+    },
+    {
+      "id": "post-mauryan",
+      "title": "Post-Mauryan Period",
+      "startYear": -185,
+      "endYear": 300,
+      "lane": "north",
+      "category": "Period",
+      "sortOrder": 6,
+      "sourcePdfs": [
+        "post mauryan empire lecture 1.pdf",
+        "post mauryan empire lecture 2.pdf",
+        "post mauryan empire lecture 3.pdf"
+      ],
+      "parallelIds": ["sangam-era"],
+      "summary": "Shungas, Kanvas, Satavahanas, Indo-Greeks, Kushanas; trade and art flourish.",
+      "sections": {
+        "rulers": [
+          "Pushyamitra Shunga (185 BCE) — founded Shunga dynasty",
+          "Simuka — founder of Satavahana dynasty",
+          "Kanishka (Kushana) — greatest Kushana ruler; 2nd Buddhist council at Kashmir"
+        ],
+        "events": [
+          "Indo-Greek invasion (Menander/Milinda)",
+          "Satavahanas — Deccan, issued coins, patronized Buddhism",
+          "Kushanas — Gandhara art; Kanishka era begins c. 78 CE (Saka era)"
+        ],
+        "administration": ["Satavahanas: feudatory system; Nashik inscriptions"],
+        "architecture": [
+          "Stupas: Bharhut, Sanchi, Amaravati",
+          "Gandhara art — Greco-Buddhist style"
+        ],
+        "religion": ["Buddhism spreads; Mahayana develops; Jainism continues"],
+        "literature": ["Milindapanho — Nagasena & Menander dialogue"],
+        "artCulture": ["Gandhara Buddha statues; Mathura school begins"]
+      },
+      "examFacts": [
+        "Saka era starts 78 CE (Kanishka convention)",
+        "Gandhara art = Greek + Indian fusion",
+        "Satavahanas also called Andhras",
+        "Nasik inscription — Gautamiputra Satakarni"
+      ],
+      "keywords": ["Shunga", "Satavahana", "Kushana", "Kanishka", "Gandhara", "Sanchi"],
+      "children": []
+    },
+    {
+      "id": "religious-movements",
+      "title": "Buddhism & Jainism",
+      "startYear": -600,
+      "endYear": 200,
+      "lane": "religion",
+      "category": "Religion",
+      "sortOrder": 7,
+      "sourcePdfs": [
+        "relegious revolution(1).pdf",
+        "relegious revolution(2).pdf",
+        "relegious revolution(3).pdf",
+        "relegious revolution(4).pdf"
+      ],
+      "parallelIds": ["mahajanapadas", "mauryan-empire"],
+      "summary": "Shramanic traditions challenging Vedic orthodoxy; major impact under Mauryas.",
+      "sections": {
+        "rulers": [
+          "Buddha (Siddhartha Gautama) — born Lumbini, enlightened Bodh Gaya",
+          "Mahavira (Vardhamana) — 24th Tirthankara; born Kundagrama (Vaishali)"
+        ],
+        "events": [
+          "Buddha: First sermon Sarnath (Dhammacakkappavattana)",
+          "Four Noble Truths; Eightfold Path",
+          "Buddhist councils: 1st Rajgir, 2nd Vaishali, 3rd Pataliputra (Ashoka), 4th Kashmir (Kanishka)",
+          "Jain councils: 1st Pataliputra, 2nd Vallabhi"
+        ],
+        "administration": [],
+        "architecture": [
+          "Buddhist: stupas, chaityas, viharas",
+          "Jain: Dilwara (later), cave temples"
+        ],
+        "religion": [
+          "Buddha — Eightfold Path, Middle Way",
+          "Mahavira — Triratna (Right faith, knowledge, conduct); Ahimsa",
+          "Digambara vs Svetambara (Jain schism)"
+        ],
+        "literature": [
+          "Tripitakas (Pali) — Vinaya, Sutta, Abhidhamma",
+          "Jain: Agamas in Ardhamagadhi"
+        ],
+        "artCulture": ["Buddhist symbols: dharmachakra, lotus, bodhi tree"]
+      },
+      "examFacts": [
+        "Buddha born 563 BCE (conventional) — Lumbini (Nepal)",
+        "Mahavira preceded Buddha slightly (599 BCE conventional)",
+        "Ashoka — greatest patron of Buddhism",
+        "Hinayana vs Mahayana split later",
+        "Jainism: Syadvada (doctrine of maybe)"
+      ],
+      "keywords": ["Buddha", "Mahavira", "Four Noble Truths", "Triratna", "councils"],
+      "children": [
+        { "id": "buddhism", "title": "Buddhism", "type": "Religion", "details": ["Three jewels: Buddha, Dhamma, Sangha"] },
+        { "id": "jainism", "title": "Jainism", "type": "Religion", "details": ["Five vows (Mahavratas) for monks"] }
+      ]
+    },
+    {
+      "id": "gupta-era",
+      "title": "Gupta Empire",
+      "startYear": 320,
+      "endYear": 550,
+      "lane": "north",
+      "category": "Dynasty",
+      "sortOrder": 8,
+      "sourcePdfs": ["Gupta Era 01.pdf"],
+      "parallelIds": ["sangam-era", "south-indian-empires"],
+      "summary": "Classical golden age; Chandragupta I, Samudragupta, Chandragupta II (Vikramaditya).",
+      "sections": {
+        "rulers": [
+          "Chandragupta I — Gupta era begins (320 CE); Licchavi marriage",
+          "Samudragupta — 'Indian Napoleon'; Allahabad pillar inscription",
+          "Chandragupta II (Vikramaditya) — Fa-Hien visited; peak",
+          "Skandagupta — repelled Hunas"
+        ],
+        "events": [
+          "Allahabad (Prayag) Prasasti — Harisena eulogy of Samudragupta",
+          "Fa-Hien (399–414 CE) — Chinese pilgrim; no mention of harsh rule",
+          "Decline: Huna invasions (Toramana, Mihirakula)"
+        ],
+        "administration": [
+          "Provincial: Bhuktis → Vishayas → Nagaras",
+          "Land grants (Fircopper plate inscriptions)",
+          "Less centralized than Mauryas"
+        ],
+        "architecture": [
+          "Dashavatara temple (Deogarh), Udayagiri caves",
+          "Iron pillar (Mehrauli, Delhi) — corrosion resistant"
+        ],
+        "religion": [
+          "Hindu revival; Vishnu, Shiva worship",
+          "Buddhism still patronized (Nalanda founded later)"
+        ],
+        "literature": [
+          "Kalidasa — Shakuntala, Meghaduta",
+          "Aryabhata — Aryabhatiyam (499 CE); pi, zero",
+          "Varahamihira, Vishakhadatta"
+        ],
+        "artCulture": [
+          "Gupta art: Sarnath Buddha (refined), Mathura school",
+          "Gold coins (dinara); Chandragupta II types"
+        ]
+      },
+      "examFacts": [
+        "Gupta period = Golden Age of Indian culture (SSC standard answer)",
+        "Aryabhata — heliocentric hints, sine table",
+        "Iron Pillar — Gupta (Chandragupta II attribution)",
+        "Nalanda University — later Gupta/Harsha patronage",
+        "Samudragupta = poet + warrior (lyrist king)"
+      ],
+      "keywords": ["Samudragupta", "Vikramaditya", "Fa-Hien", "Kalidasa", "Aryabhata", "golden age"],
+      "children": []
+    },
+    {
+      "id": "post-gupta",
+      "title": "Post-Gupta & Harsha",
+      "startYear": 550,
+      "endYear": 750,
+      "lane": "north",
+      "category": "Period",
+      "sortOrder": 9,
+      "sourcePdfs": ["Post Gupta Era 02.pdf"],
+      "parallelIds": ["pre-medieval-dynasties"],
+      "summary": "Harshavardhana; Hiuen Tsang; regional kingdoms emerge.",
+      "sections": {
+        "rulers": [
+          "Harshavardhana (606–647 CE) — Kannauj; last great Hindu emperor of north",
+          "Pulakeshin II (Chalukya) — defeated Harsha (Narmada battle)"
+        ],
+        "events": [
+          "Hiuen Tsang (629–645 CE) — Si-yu-ki account",
+          "Harsha: Kannauj assembly; patron of Nalanda",
+          "Tripartite struggle later (Pratihara-Pala-Rashtrakuta)"
+        ],
+        "administration": ["Harsha: feudal elements strengthen"],
+        "architecture": [],
+        "religion": ["Harsha initially Shaiva, later Mahayana Buddhist"],
+        "literature": ["Bana — Harshacharita; Harsha himself wrote plays (Nagananda)"],
+        "artCulture": ["Mandore plates; Banskhera inscription"]
+      },
+      "examFacts": [
+        "Hiuen Tsang = Chinese pilgrim at Harsha's court",
+        "Harsha = Pushyabhuti dynasty",
+        "Nalanda — famous university (Bihar)",
+        "Battle at Narmada — Harsha stopped by Pulakeshin II"
+      ],
+      "keywords": ["Harsha", "Hiuen Tsang", "Kannauj", "Nalanda", "Pulakeshin"],
+      "children": []
+    },
+    {
+      "id": "pre-medieval-dynasties",
+      "title": "Pre-Medieval Dynasties (North)",
+      "startYear": 550,
+      "endYear": 1200,
+      "lane": "north",
+      "category": "Dynasty",
+      "sortOrder": 10,
+      "sourcePdfs": [
+        "Pre medieval dyansty 01(after gupta).pdf",
+        "Pre medieval dyansty 02(after gupta).pdf",
+        "Pre medieval dyansty 03(after gupta).pdf"
+      ],
+      "parallelIds": ["south-indian-empires"],
+      "summary": "Chalukyas, Pallavas, Rashtrakutas, Pratiharas, Palas — regional powers.",
+      "sections": {
+        "rulers": [
+          "Pulakeshin II (Chalukya)",
+          "Dantidurga (Rashtrakuta founder)",
+          "Dharmapala (Pala — Bengal)",
+          "Mihira Bhoja (Pratihara)"
+        ],
+        "events": [
+          "Tripartite struggle: Pratihara, Pala, Rashtrakuta for Kannauj",
+          "Arab invasion of Sind (712 CE — Muhammad bin Qasim)",
+          "Chola rise in south (see South Indian empires)"
+        ],
+        "administration": ["Feudatory samantas system expands"],
+        "architecture": [
+          "Chalukya: Aihole, Badami, Pattadakal",
+          "Pallava: Mahabalipuram shore temple, rathas"
+        ],
+        "religion": ["Shankaracharya (Advaita) — 8th c."],
+        "literature": [],
+        "artCulture": ["Temple architecture evolves (Nagara, Dravida beginnings)"]
+      },
+      "examFacts": [
+        "Tripartite struggle — SSC favourite topic",
+        "712 CE — Arab conquest of Sind",
+        "Rashtrakutas = Deccan; capital Manyakheta",
+        "Palas = Bengal; patronized Buddhism"
+      ],
+      "keywords": ["Pratihara", "Pala", "Rashtrakuta", "Chalukya", "Pallava", "tripartite"],
+      "children": []
+    },
+    {
+      "id": "sangam-era",
+      "title": "Sangam Age",
+      "startYear": -300,
+      "endYear": 300,
+      "lane": "south",
+      "category": "Period",
+      "sortOrder": 11,
+      "sourcePdfs": ["Sangam Era(after pre medieval).pdf"],
+      "parallelIds": ["mauryan-empire", "post-mauryan", "gupta-era"],
+      "summary": "Early Tamil literature; Chera, Chola, Pandya kingdoms.",
+      "sections": {
+        "rulers": [
+          "Cheras — Kerala/West Tamil Nadu",
+          "Cholas — Kaveri delta",
+          "Pandyas — Madurai"
+        ],
+        "events": [
+          "Sangam assemblies — poets gathered at Madurai (legendary)",
+          "Three Sangams (literary tradition)",
+          "Roman trade — pepper, pearls exported"
+        ],
+        "administration": ["Hereditary monarchy; velirs (chieftains)"],
+        "architecture": [],
+        "religion": ["Murugan, Kotravai, Vishnu, Shiva mentioned in Sangam poetry"],
+        "literature": [
+          "Tolkappiyam — grammar",
+          "Ettutogai, Pattuppattu — anthologies",
+          "Silappadikaram, Manimekalai — epics (later Sangam age)"
+        ],
+        "artCulture": ["Tamil as classical language; megalithic burials in south"]
+      },
+      "examFacts": [
+        "Sangam = assembly of poets (Tamil)",
+        "Three kingdoms: Chera, Chola, Pandya — always together in exams",
+        "Roman coins found in south India",
+        "Tolkappiyam = earliest Tamil grammar"
+      ],
+      "keywords": ["Sangam", "Chera", "Chola", "Pandya", "Tolkappiyam", "Tamil"],
+      "children": []
+    },
+    {
+      "id": "south-indian-empires",
+      "title": "South Indian Empires",
+      "startYear": 300,
+      "endYear": 1200,
+      "lane": "south",
+      "category": "Dynasty",
+      "sortOrder": 12,
+      "sourcePdfs": [
+        "South Inidan emp 01.pdf",
+        "South Inidan emp 02.pdf"
+      ],
+      "parallelIds": ["pre-medieval-dynasties", "gupta-era"],
+      "summary": "Imperial Cholas, Pallavas, Pandyas; Chola overseas expansion.",
+      "sections": {
+        "rulers": [
+          "Rajaraja I (985–1014) — Chola peak; Brihadeshwara temple",
+          "Rajendra I — Gangaikonda Cholapuram; naval expedition",
+          "Krishna III (Rashtrakuta) — last great Rashtrakuta"
+        ],
+        "events": [
+          "Chola naval campaigns — Sri Lanka, Southeast Asia",
+          "Pallava-Chalukya conflicts",
+          "Decline of Cholas by 13th c."
+        ],
+        "administration": ["Chola village assemblies (sabhas); detailed inscriptions"],
+        "architecture": [
+          "Brihadeshwara Temple (Tanjore) — Rajaraja I",
+          "Gangaikonda Cholapuram — Rajendra I",
+          "Shore Temple, Mahabalipuram (Pallava)"
+        ],
+        "religion": ["Shiva patronized; temple as economic hub"],
+        "literature": ["Devotional literature grows (see Bhakti)"],
+        "artCulture": ["Bronze Nataraja icons (Chola)"]
+      },
+      "examFacts": [
+        "Brihadeshwara = Rajaraja I (1010 CE approx)",
+        "Rajendra I assumed title Gangaikonda Chola",
+        "Chola bronze sculpture — world famous",
+        "Uttaramerur inscription — Chola local governance"
+      ],
+      "keywords": ["Chola", "Pallava", "Rajaraja", "Brihadeshwara", "Gangaikonda"],
+      "children": []
+    },
+    {
+      "id": "vijayanagara-bahmani",
+      "title": "Vijayanagara & Bahmani Kingdoms",
+      "startYear": 1336,
+      "endYear": 1646,
+      "lane": "deccan",
+      "category": "Dynasty",
+      "sortOrder": 13,
+      "sourcePdfs": [
+        "Vijaynagar Empire and bahamani empire Lec 01.pdf",
+        "Vijaynagar Empire and bahamani empire Lec 02.pdf"
+      ],
+      "parallelIds": ["delhi-sultanate", "bhakti-sufi"],
+      "summary": "Harihara & Bukka founded Vijayanagara; Bahmani Sultanate at Gulbarga/Bidar.",
+      "sections": {
+        "rulers": [
+          "Harihara I & Bukka Raya I — Vijayanagara founders (1336)",
+          "Krishnadevaraya (1509–1529) — greatest Vijayanagara ruler",
+          "Hasan Bahman Shah — Bahmani founder (1347)"
+        ],
+        "events": [
+          "Battle of Talikota (1565) — Vijayanagara defeated by Deccan Sultanates",
+          "Krishnadevaraya — Battle of Raichur (1510)",
+          "Bahmani split into five Deccan sultanates"
+        ],
+        "administration": [
+          "Vijayanagara: Amara-nayaka system (feudatory)",
+          "Bahmani: nobles (afaqis vs deccanis conflict)"
+        ],
+        "architecture": [
+          "Hampi — Virupaksha temple, Vittala temple, stone chariot",
+          "Bahmani: Gol Gumbaz (Bijapur — later Adil Shahi)"
+        ],
+        "religion": ["Tolerance; patronized all religions"],
+        "literature": [
+          "Ashtadiggajas — eight poets at Krishnadevaraya's court",
+          "Amuktamalyada — Krishnadevaraya's Telugu work"
+        ],
+        "artCulture": ["Hampi ruins — UNESCO; composite Indo-Islamic in Deccan"]
+      },
+      "examFacts": [
+        "Krishnadevaraya = Tuluva dynasty",
+        "Battle of Talikota (Rakshasi-Tangadi) 1565",
+        "Hampi = capital Vijayanagara on Tungabhadra",
+        "Bahmani capital: Gulbarga then Bidar",
+        "Domingo Paes (Portuguese) described Vijayanagara"
+      ],
+      "keywords": ["Vijayanagara", "Bahmani", "Krishnadevaraya", "Hampi", "Talikota", "Amara-nayaka"],
+      "children": []
+    },
+    {
+      "id": "delhi-sultanate",
+      "title": "Delhi Sultanate",
+      "startYear": 1206,
+      "endYear": 1526,
+      "lane": "medieval",
+      "category": "Sultanate",
+      "sortOrder": 14,
+      "sourcePdfs": [
+        "Delhi sultanate 1.pdf",
+        "Delhi sultanate 2.pdf",
+        "Delhi sultanate 3.pdf",
+        "Delhi sultanate 4.pdf",
+        "Delhi sultanate 5.pdf",
+        "Delhi sultanate 6.pdf"
+      ],
+      "parallelIds": ["vijayanagara-bahmani", "bhakti-sufi", "foreign-invasions"],
+      "summary": "Slave → Khilji → Tughlaq → Sayyid → Lodi dynasties; Indo-Islamic architecture.",
+      "sections": {
+        "rulers": [
+          "Qutbuddin Aibak (1206–1210) — Mamluk/Slave dynasty founder",
+          "Iltutmish — consolidated Sultanate",
+          "Balban — strengthened monarchy",
+          "Alauddin Khilji (1296–1316) — market reforms, Chittor",
+          "Muhammad bin Tughlaq (1325–1351) — token currency, capital shift",
+          "Firoz Shah Tughlaq — irrigation, hospitals",
+          "Ibrahim Lodi — last Sultan (defeated by Babur 1526)"
+        ],
+        "events": [
+          "1206 — Sultanate begins after Muhammad Ghori's death",
+          "Battle of Tarain (1191, 1192) — Ghori vs Prithviraj",
+          "Timur invasion (1398) — Tughlaq weakened",
+          "First Battle of Panipat (1526) — Babur ends Sultanate"
+        ],
+        "administration": [
+          "Iqta system — land revenue assignment",
+          "Alauddin's price control measures",
+          "Muhammad bin Tughlaq's experiments (Daulatabad shift)"
+        ],
+        "architecture": [
+          "Qutub Minar (started Aibak, completed Iltutmish)",
+          "Alai Darwaza, Quwwat-ul-Islam mosque",
+          "Firoz Shah Kotla, Hauz Khas"
+        ],
+        "religion": ["Sufi orders spread; state not strictly theocratic initially"],
+        "literature": ["Persian court language; Ziauddin Barani — Tarikh-i-Firoz Shahi"],
+        "artCulture": ["Indo-Islamic architecture matures; calligraphy on monuments"]
+      },
+      "examFacts": [
+        "Qutub Minar — UNESCO; started by Aibak",
+        "Alauddin Khilji — chehra system, market reforms",
+        "Muhammad bin Tughlaq — most experiments (token coins failed)",
+        "Slave dynasty = Mamluk dynasty (same)",
+        "1526 Panipat — end of Delhi Sultanate",
+        "Khilji dynasty = Khilji Revolution (power shift from aristocratic Turks to lower-class Turks/Afghans)",
+        "Khilji rulers: Jalaluddin, Alauddin, Qutubuddin Mubarak Shah, Nasiruddin Khusro (1290–1320)"
+      ],
+      "keywords": ["Qutub Minar", "Alauddin Khilji", "Tughlaq", "Iqta", "Panipat", "Ghori"],
+      "children": [
+        { "id": "slave-dynasty", "title": "Slave Dynasty", "type": "Dynasty", "details": ["1206–1290; Qutbuddin Aibak"] },
+        { "id": "khilji", "title": "Khilji Dynasty", "type": "Dynasty", "details": ["1290–1320; Alauddin Khilji peak"] },
+        { "id": "tughlaq", "title": "Tughlaq Dynasty", "type": "Dynasty", "details": ["1320–1414; Muhammad bin Tughlaq"] }
+      ]
+    },
+    {
+      "id": "provincial-states",
+      "title": "Provincial & Regional States",
+      "startYear": 1206,
+      "endYear": 1700,
+      "lane": "regional",
+      "category": "Regional",
+      "sortOrder": 15,
+      "sourcePdfs": [
+        "provincial state lec 1.pdf",
+        "provincial state lec 2.pdf"
+      ],
+      "parallelIds": ["delhi-sultanate"],
+      "summary": "Bengal, Avadh, Hyderabad, Rajput states, Marathas (rise), Sikhs.",
+      "sections": {
+        "rulers": [
+          "Sher Shah Suri — Sur dynasty (brief interruption of Mughal rise)",
+          "Rajput states: Mewar (Rana Sanga), Marwar",
+          "Hyderabad — Asaf Jahi (later)"
+        ],
+        "events": [
+          "Breakaway provinces after Tughlaq decline",
+          "Sher Shah: Grand Trunk Road, postal system",
+          "Rajput-Mughal alliances (later period)"
+        ],
+        "administration": [
+          "Sher Shah's revenue reforms (later adopted by Akbar)",
+          "Zabti system precursor"
+        ],
+        "architecture": ["Sher Shah's tomb (Sasaram)"],
+        "religion": [],
+        "literature": [],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Sher Shah = real founder of administrative reforms (GT Road)",
+        "Sur dynasty between Suri and Humayun",
+        "Rajput states — Mewar most prominent resistance"
+      ],
+      "keywords": ["Sher Shah", "Rajput", "provincial", "Sur dynasty"],
+      "children": []
+    },
+    {
+      "id": "bhakti-sufi",
+      "title": "Bhakti & Sufi Movements",
+      "startYear": 700,
+      "endYear": 1700,
+      "lane": "religion",
+      "category": "Movement",
+      "sortOrder": 16,
+      "sourcePdfs": ["Bhakti & Sufi movement.pdf"],
+      "parallelIds": ["delhi-sultanate", "vijayanagara-bahmani"],
+      "summary": "Devotional Hinduism and Islamic mysticism; social reform and vernacular literature.",
+      "sections": {
+        "rulers": [],
+        "events": [
+          "Bhakti: Alvars (Vaishnavite, south), Nayanars (Shaivite)",
+          "Ramanuja — Vishishtadvaita; Ramananda — north India bhakti",
+          "Kabir, Guru Nanak — nirguna bhakti",
+          "Chaitanya (Bengal), Mirabai (Rajasthan)",
+          "Sufi: Chishti (Khwaja Moinuddin Chishti, Ajmer), Suhrawardi, Qadiri"
+        ],
+        "administration": [],
+        "architecture": ["Ajmer Sharif Dargah (Chishti)"],
+        "religion": [
+          "Saguna vs Nirguna bhakti",
+          "Sufi concepts: pir-murid, khanqah",
+          "Syncretic traditions at popular level"
+        ],
+        "literature": [
+          "Tulsidas — Ramcharitmanas",
+          "Surdas, Mirabai — Krishna bhakti",
+          "Bulleh Shah, Baba Farid — Sufi poetry"
+        ],
+        "artCulture": ["Kirtan, qawwali musical traditions"]
+      },
+      "examFacts": [
+        "Alvars = Vaishnavite Tamil saints (12)",
+        "Nayanars = Shaivite Tamil saints (63)",
+        "Kabir — doha, nirguna",
+        "Khwaja Moinuddin Chishti — Ajmer dargah",
+        "Guru Nanak — founder of Sikhism (1469)"
+      ],
+      "keywords": ["Bhakti", "Sufi", "Kabir", "Chishti", "Alvars", "Ramanuja"],
+      "children": []
+    },
+    {
+      "id": "foreign-invasions",
+      "title": "Foreign Invasions",
+      "startYear": 1000,
+      "endYear": 1526,
+      "lane": "invasions",
+      "category": "Invasion",
+      "sortOrder": 17,
+      "sourcePdfs": ["forein invasions.pdf"],
+      "parallelIds": ["delhi-sultanate"],
+      "summary": "Mahmud Ghazni, Muhammad Ghori, Timur, Babur — path to Sultanate and Mughal entry.",
+      "sections": {
+        "rulers": [
+          "Mahmud of Ghazni (997–1030) — 17 invasions of India",
+          "Muhammad Ghori — defeated Prithviraj; laid Sultanate foundation",
+          "Timur (1398) — sacked Delhi",
+          "Babur (1526) — First Panipat"
+        ],
+        "events": [
+          "1025 — Somnath temple raid (Mahmud)",
+          "1191/1192 — Battles of Tarain",
+          "1398 — Timur invasion during Tughlaq weakness",
+          "1526 — Babur vs Ibrahim Lodi (Panipat); gunpowder + tulughma"
+        ],
+        "administration": [],
+        "architecture": [],
+        "religion": ["Mahmud — iconoclasm; plunder motive"],
+        "literature": ["Al-Biruni accompanied Mahmud — Kitab-ul-Hind"],
+        "artCulture": []
+      },
+      "examFacts": [
+        "Mahmud of Ghazni — Somnath (1025), never settled in India",
+        "Muhammad Ghori — real founder of Muslim rule in north",
+        "Timur = Gurkani, invaded as Tughlaqs weak",
+        "Babur — Baburnama, First Panipat 1526",
+        "Al-Biruni studied India scientifically"
+      ],
+      "keywords": ["Ghazni", "Ghori", "Timur", "Babur", "Tarain", "Panipat", "Somnath"],
+      "children": []
+    }
+  ],
+  "edges": [
+    { "from": "mauryan-empire", "to": "sangam-era", "type": "parallel" },
+    { "from": "post-mauryan", "to": "sangam-era", "type": "parallel" },
+    { "from": "gupta-era", "to": "sangam-era", "type": "parallel" },
+    { "from": "gupta-era", "to": "south-indian-empires", "type": "parallel" },
+    { "from": "delhi-sultanate", "to": "vijayanagara-bahmani", "type": "parallel" },
+    { "from": "delhi-sultanate", "to": "bhakti-sufi", "type": "parallel" },
+    { "from": "mahajanapadas", "to": "religious-movements", "type": "parallel" }
+  ]
+}
